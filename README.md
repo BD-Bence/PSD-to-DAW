@@ -4,7 +4,7 @@ Slides, notes and links to the code modules presented at Bence's [ADC2025 talk](
 
 - [Presentation](#presentation)
   - [Slides](#slides)
-  - [Slide Notes](#slide-notes)
+  - [Talk Notes](#talk-notes)
 - [Code Modules](#code-modules)
   - [Split View](#split-view)
   - [Photoshop Exporter](#photoshop-exporter)
@@ -25,9 +25,11 @@ Slides, notes and links to the code modules presented at Bence's [ADC2025 talk](
 
 https://docs.google.com/presentation/d/1Z91UuA1wCUi3zR9ylCIkjqZXBWPViMn8wDHYC034nqs/view 
 
-## Slide Notes
+## Talk Notes
 
 Pending upload.
+
+Part 1: https://playfultones.com/blog/reflections-on-building-a-pixel-perfect-ui-pipeline-in-juce-applications---part-1
 
 # Code Modules
 
